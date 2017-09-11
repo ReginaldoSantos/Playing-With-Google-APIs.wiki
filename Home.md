@@ -1,9 +1,7 @@
-<a name="welcome" />
 # Welcome to the Playing-With-Google-APIs wiki!
 
 Playing around with google directory API.
 
-<a name="stack" />
 ## This project uses a very common Java App Stack
 
 | Java             | Maven              | Eclipse          | Tomcat                  |
